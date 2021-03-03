@@ -2,6 +2,14 @@ Welcome to the matrix-groupme-go wiki!
 
 This bridge is still in a very early stage, obligatory - do not use for production workloads.
 
+## Use
+
+1. Invite @groupmebot:example.com (replacing example.com with your homeserver)
+2. Type `help`
+3. Get your access token from <https://dev.groupme.com/>
+4. The first thing that needs to be done from that list of commands is `login <access token from step 3>`
+
+
 ## Install
 
 To install, download the binary, easiest at this point, copy the example config into config.yaml, and fill out the appropriate values.
